@@ -1,6 +1,6 @@
 {
-  "version": "v21.35.448 (patches 2.5.0.mpp)",
-  "versionCode": 20221366,
-  "zipUrl": "https://github.com/NBruderman/revanced-magisk-module/releases/download/20221366/youtube-morphe-module-v21.35.448-all.zip",
+  "version": "v21.35.448 (patches 2.6.0.mpp)",
+  "versionCode": 20221367,
+  "zipUrl": "https://github.com/NBruderman/revanced-magisk-module/releases/download/20221367/youtube-morphe-module-v21.35.448-all.zip",
   "changelog": "https://raw.githubusercontent.com/NBruderman/revanced-magisk-module/update/build.md"
 }
