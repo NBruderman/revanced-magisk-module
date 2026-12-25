@@ -34,6 +34,7 @@ enable-update-checks = true
 
 [GooglePhotos]
 build-mode = "both"
+patches-version = "dev"
 patches-source = "RookieEnough/De-Vanced"
 rv-brand = "DeVanced"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
